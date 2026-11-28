@@ -11,7 +11,8 @@
 
 ## ⚡ Global Hotkey
 
-- **Linux & Windows**: `Alt + Space`
+- **Linux**: `Win + Space` (`Super + Space`)
+- **Windows**: `Alt + Space`
 - **macOS**: `⌥ + Space` (Option + Space)
 
 Press from anywhere to summon the floating quick-capture panel without switching away from your current work.
